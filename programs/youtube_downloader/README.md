@@ -1,7 +1,8 @@
 ## 1. Create Virtual Environment for clean install:
-> **Reminder:** The '.venv' is the file name. Dot files are config files hidden
-> by the file-system. '.venv' can be named anything and without the '.' we can
+> **Reminder:** The '.venv' is the config file name. Dot files are files hidden
+> by the file-system. '.venv' can be named anything and without the '.' to
 > unhide it. (e.g python3 -m venv virtual_environment)
+
 ### Linux
 -  python3 -m venv .venv
 -  source .venv/bin/activate   
