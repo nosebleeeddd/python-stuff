@@ -1,2 +1,2 @@
-#pytube==15.0.0
+# sudo apt install ffmpeg  (make sure to install ffmpeg for merging file)
 pytubefix==10.3.8
