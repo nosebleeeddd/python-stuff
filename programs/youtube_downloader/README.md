@@ -1,15 +1,15 @@
 ## 1. Create Virtual Environment for clean install:
 ### Linux
-python3 -m venv .venv
-source .venv/bin/activate   
+-  python3 -m venv .venv
+-  source .venv/bin/activate   
 
 ### Windows(powershell)
-py -m venv .venv
-.venv\Scripts\Activate.ps1
+-  py -m venv .venv
+-  .venv\Scripts\Activate.ps1
 
 ### Windows(CMD)
-python -m venv .venv
-.venv\Scripts\activate.bat
+-  python -m venv .venv
+-  .venv\Scripts\activate.bat
 
 ## 2. Install to your Virtual Environment:
 python3 -m pip install -U pytubefix
